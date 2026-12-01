@@ -1,0 +1,16 @@
+name: MoldePowers
+version: '${version}'
+main: dev.moldepowers.MoldePowersPlugin
+api-version: '26.3'
+description: Moldes de ferraria concedem efeitos de pocao na mao principal ou secundaria.
+authors: [MoldePowers]
+commands:
+  moldepowers:
+    description: Comandos administrativos do MoldePowers
+    usage: /<command> reload
+    aliases: [mpowers]
+    permission: moldepowers.admin
+permissions:
+  moldepowers.admin:
+    description: Permite recarregar o MoldePowers
+    default: op

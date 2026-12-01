@@ -1,0 +1,37 @@
+# MoldePowers - configuracao
+#
+# Efeitos: use o ID do Minecraft (ex.: strength, speed, fire_resistance, resistance,
+# haste, jump_boost, regeneration...). O prefixo "minecraft:" e opcional.
+# Nivel: numero normal (1 = I, 2 = II, 3 = III ...).
+
+# De quantos em quantos ticks o plugin confere as maos dos jogadores (20 ticks = 1 s).
+# Alem disso, trocar de item/soltar/guardar o molde atualiza o efeito quase na hora.
+update-interval-ticks: 10
+
+# Duracao (em ticks) de cada aplicacao do efeito. O plugin renova antes de acabar e
+# remove o efeito assim que o molde sai das maos. Valor minimo efetivo: 3x o intervalo + 20.
+effect-duration-ticks: 240
+
+# Mostrar particulas do efeito ao redor do jogador?
+show-particles: false
+
+# Mostrar o icone do efeito no canto da tela?
+show-icon: true
+
+molds:
+  sentry:                # SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE
+    enabled: true
+    effect: strength
+    level: 2
+  vex:                   # VEX_ARMOR_TRIM_SMITHING_TEMPLATE
+    enabled: true
+    effect: speed
+    level: 3
+  rib:                   # RIB_ARMOR_TRIM_SMITHING_TEMPLATE
+    enabled: true
+    effect: fire_resistance
+    level: 2
+  silence:               # SILENCE_ARMOR_TRIM_SMITHING_TEMPLATE
+    enabled: true
+    effect: resistance
+    level: 1
